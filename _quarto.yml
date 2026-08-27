@@ -1,13 +1,18 @@
 project:
   type: website
+  output-dir: docs/
 
 website:
-  title: "hannah_personal_site"
+  title: "Hannah Dewey"
   navbar:
     left:
       - href: index.qmd
         text: Home
       - about.qmd
+      - href: media/Dewey_Aug2026_CV.pdf
+        text: CV
+        target: _blank
+        
 
 format:
   html:
@@ -16,6 +21,7 @@ format:
       - brand
     css: styles.css
     toc: true
+    page-layout: full
 
-editor: visual
+editor: source
 
