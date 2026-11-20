@@ -9,7 +9,7 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
-      - href: media/Dewey_Aug2026_CV.pdf
+      - href: media/Dewey_Nov2026_CV.pdf
         text: CV
         target: _blank
         
