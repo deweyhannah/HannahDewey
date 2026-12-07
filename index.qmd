@@ -5,7 +5,7 @@ toc: false
 about: 
   template: jolla
   image-width: 17em
-  image-shape: round
+  image-shape: rounded
 ---
 
 I am a Predoctoral Candidate in the Mammalian Genetics at JAX program through Tufts University. My current research project involves systems genetics, network biology, and gene-by-environment interactions.
